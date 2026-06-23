@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CV Gemi Ajijah</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+:root {
+    --bg: #f5f8ff;
+    --surface: rgba(255,255,255,0.92);
+    --primary: #4f46e5;
+    --secondary: #0d6efd;
+    --text: #1f2937;
+    --muted: #6b7280;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top left, rgba(79,70,229,0.18), transparent 30%),
+                radial-gradient(circle at bottom right, rgba(13,110,253,0.16), transparent 35%),
+                var(--bg);
+    color: var(--text);
+}
+
+.hero {
+    background: linear-gradient(135deg, rgba(79,70,229,0.94), rgba(13,110,253,0.94));
+    color: white;
+    padding: 60px 20px 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    right: -120px;
+    bottom: -40px;
+    width: 260px;
+    height: 260px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 50%;
+}
+
+nav {
+    padding: 1rem 0;
+}
+
+nav .brand {
+    color: white;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.hero .hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.profile-card {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.22);
+    backdrop-filter: blur(12px);
+    padding: 24px;
+    border-radius: 28px;
+}
+
+.profile-img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid rgba(255,255,255,0.9);
+    box-shadow: 0 18px 40px rgba(15,23,42,0.18);
+}
+
+/* Online status dot */
+.profile-img-wrap {
+    position: relative;
+    display: inline-block;
+}
+.status-dot {
+    position: absolute;
+    right: 10px;
+    bottom: 8px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #16a34a; /* hijau */
+    border: 3px solid rgba(255,255,255,0.95);
+    box-shadow: 0 4px 10px rgba(22,163,74,0.24);
+}
+
+.profile-meta {
+    gap: 8px;
+    color: rgba(255,255,255,0.9);
+}
+
+/* gallery removed */
+
+.section-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.section-title::before {
+    content: "";
+    width: 48px;
+    height: 3px;
+    background: var(--secondary);
+    border-radius: 999px;
+}
+
+.card-custom {
+    border: none;
+    border-radius: 24px;
+    background: var(--surface);
+    box-shadow: 0 18px 40px rgba(15,23,42,0.08);
+    margin-bottom: 24px;
+}
+
+.card-custom h3 {
+    margin-bottom: 1rem;
+    color: var(--text);
+}
+
+.badge-soft {
+    background: rgba(79,70,229,0.12);
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.progress {
+    height: 10px;
+    border-radius: 999px;
+    overflow: hidden;
+    box-shadow: inset 0 1px 3px rgba(15,23,42,0.12);
+}
+
+.progress-bar {
+    background: linear-gradient(90deg, #4f46e5, #3b82f6);
+}
+
+.skill-item {
+    margin-bottom: 1.25rem;
+}
+
+.skill-item p {
+    margin: 0 0 0.4rem;
+    font-weight: 600;
+}
+
+footer {
+    text-align: center;
+    padding: 24px 0;
+    color: var(--muted);
+}
+
+input[type="file"] {
+    color: white;
+}
+
+@media (min-width: 992px) {
+    .hero {
+        padding: 80px 40px 50px;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+    <div class="container hero-content">
+        <nav class="d-flex justify-content-between align-items-center">
+            <div class="brand">CV Gemi Ajijah</div>
+            <div class="d-flex gap-3 align-items-center">
+                <a href="#about" class="text-white text-decoration-none">Tentang</a>
+                <a href="#contact" class="text-white text-decoration-none">Kontak</a>
+            </div>
+        </nav>
+
+        <div class="row align-items-center gy-4">
+            <div class="col-lg-7">
+                <span class="badge badge-soft py-2 px-3">Mahasiswa & Kreatif</span>
+                <h1 class="mt-3 mb-3 fw-bold">Halo, saya Gemi Ajijah</h1>
+                <p class="lead text-white-75 mb-4">Saya mahasiswa aktif dengan latar belakang Multimedia dan pengalaman praktis PKL di pelayanan publik. Saya menyukai kerja tim, komunikasi, dan menciptakan konten kreatif.</p>
+
+                <div class="d-flex flex-wrap gap-2 mb-3 profile-meta">
+                    <span>Hobi: Bernyanyi</span>
+                    <span>UKM: Harmoni Serenade (MORE)</span>
+                    <span>Lulus SMK 2024</span>
+                </div>
+
+                <div class="profile-card d-flex flex-column flex-sm-row align-items-center gap-4">
+                    <div class="profile-img-wrap">
+                        <img id="profileImage" src="https://via.placeholder.com/170" alt="Foto Gemi Ajijah" class="profile-img">
+                        <span class="status-dot" title="Online"></span>
+                    </div>
+                    <div class="text-white">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <div>
+                                <div class="fs-4 fw-bold">Gemi Ajijah</div>
+                                <div class="text-white-75">Mahasiswa Ilmu Komputer - Sistem Komputer</div>
+                            </div>
+                        </div>
+                        <div class="mb-2">Unggah foto profil</div>
+                        <button id="uploadButton" type="button" class="btn btn-light btn-sm mb-3">Pilih foto</button>
+                        <input type="file" id="photoInput" accept="image/*" style="display:none;">
+                        <!-- galeri dihapus untuk menyederhanakan UI -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="card-custom p-4">
+                    <h3>Info Singkat</h3>
+                    <ul class="list-unstyled mb-0 text-muted">
+                        <li class="mb-2"><strong>Nama:</strong> Gemi Ajijah</li>
+                        <li class="mb-2"><strong>Fakultas:</strong> Ilmu Komputer</li>
+                        <li class="mb-2"><strong>Program Studi:</strong> Sistem Komputer</li>
+                        <li class="mb-2"><strong>Universitas:</strong> Universitas Pamulang PSDKU Serang</li>
+                        <li><strong>Status:</strong> Mahasiswa Aktif</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container mt-5">
+    <div class="row gy-4">
+        <div class="col-lg-7">
+            <div id="about" class="card-custom p-4">
+                <div class="section-title">Tentang Saya</div>
+                <p>Saya adalah Gemi Ajijah, mahasiswa Multimedia yang antusias dan aktif di kegiatan kampus. Saya menyukai tantangan baru serta terus mengembangkan kemampuan komunikasi dan kerja tim saya.</p>
+                <p>Saya lulus dari SMK Negeri 3 Kota Serang jurusan Multimedia pada tahun 2024 dan saat ini aktif di UKM Harmoni Serenade (MORE) di Universitas Pamulang PSDKU Serang.</p>
+            </div>
+
+            <div class="card-custom p-4">
+                <div class="section-title">Pengalaman PKL</div>
+                <p class="text-muted">Praktik kerja lapangan di Dinas Ketenagakerjaan dan Transmigrasi Kabupaten Serang selama 2 bulan.</p>
+                <ul>
+                    <li>Pelayanan publik pencetakan kartu AK-1</li>
+                    <li>Pendaftaran dan percetakan kartu AK-1</li>
+                    <li>Pemberian stempel resmi</li>
+                    <li>Input surat masuk dan surat keluar</li>
+                </ul>
+            </div>
+
+            <div class="card-custom p-4">
+                <div class="section-title">Organisasi & Kelebihan</div>
+                <p class="mb-3">Aktif sebagai anggota UKM Harmoni Serenade (MORE) dengan kemampuan belajar cepat dan adaptasi baik dalam tim.</p>
+                <div class="row">
+                    <div class="col-md-6">
+                        <ul>
+                            <li>Mudah bekerja sama</li>
+                            <li>Disiplin dan bertanggung jawab</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <ul>
+                            <li>Cepat mempelajari hal baru</li>
+                            <li>Tidak takut menghadapi tantangan</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-5">
+            <div class="card-custom p-4">
+                <div class="section-title">Pendidikan</div>
+                <div class="mb-3">
+                    <h5 class="mb-1">Universitas Pamulang PSDKU Serang</h5>
+                    <p class="text-muted mb-0">Mahasiswa Aktif</p>
+                </div>
+                <div>
+                    <h5 class="mb-1">SMK Negeri 3 Kota Serang</h5>
+                    <p class="text-muted mb-0">Jurusan Multimedia, Lulus 2024</p>
+                </div>
+            </div>
+
+            <div class="card-custom p-4">
+                <div class="section-title">Keahlian</div>
+                <div class="skill-item">
+                    <p>Microsoft Word <span class="text-muted">90%</span></p>
+                    <div class="progress"><div class="progress-bar" role="progressbar" style="width: 90%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <p>Multimedia <span class="text-muted">85%</span></p>
+                    <div class="progress"><div class="progress-bar" role="progressbar" style="width: 85%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <p>Kerja Tim <span class="text-muted">95%</span></p>
+                    <div class="progress"><div class="progress-bar" role="progressbar" style="width: 95%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <p>Komunikasi <span class="text-muted">88%</span></p>
+                    <div class="progress"><div class="progress-bar" role="progressbar" style="width: 88%"></div></div>
+                </div>
+            </div>
+
+            <div id="contact" class="card-custom p-4 text-center">
+                <div class="section-title">Kontak Singkat</div>
+                <p class="mb-1"><strong>Email:</strong> gemiajijah054@gmail.com</p>
+                <p class="mb-1"><strong>GitHub:</strong> <a href="https://gemiajijah.github.io/gemi/" target="_blank" rel="noreferrer" class="text-decoration-none">gemiajijah.github.io/gemi</a></p>
+                <p class="mb-0"><strong>Lokasi:</strong> Serang, Banten</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    © 2026 CV Online Gemi Ajijah
+</footer>
+
+<script>
+const photoInput = document.getElementById("photoInput");
+const uploadButton = document.getElementById("uploadButton");
+const profileImage = document.getElementById("profileImage");
+
+function setProfileImage(src, save = true) {
+    if (!src) return;
+    profileImage.src = src;
+    if (save) {
+        try {
+            localStorage.setItem('profileImageSrc', src);
+        } catch (e) {
+            console.warn('Could not save image to localStorage', e);
+        }
+    }
+}
+
+// Muat gambar yang tersimpan jika ada
+document.addEventListener('DOMContentLoaded', function () {
+    try {
+        const saved = localStorage.getItem('profileImageSrc');
+        if (saved) setProfileImage(saved, false);
+    } catch (e) {
+        // localStorage bisa diblokir di beberapa mode privasi
+    }
+});
+
+uploadButton.addEventListener("click", function () {
+    photoInput.click();
+});
+
+photoInput.addEventListener("change", function (e) {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = function () {
+        setProfileImage(reader.result, true);
+    };
+    reader.readAsDataURL(file);
+});
+</script>
+</body>
+</html>
